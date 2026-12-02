@@ -1,0 +1,3 @@
+venv_nuage/
+dashboard\.streamlit\secrets.toml
+dashboard/Lib
